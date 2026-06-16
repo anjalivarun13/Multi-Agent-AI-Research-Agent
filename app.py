@@ -87,20 +87,39 @@ html, body, [class*="css"] {
 }
 
 /* ── Streamlit input overrides ── */
+
 .stTextInput > div > div > input {
-    background: rgba(255,255,255,0.05) !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    -webkit-text-fill-color: #000000 !important;
+    caret-color: #000000 !important;
+
     border: 1px solid rgba(255,140,50,0.25) !important;
     border-radius: 10px !important;
-    color: #f0ebe0 !important;
+
     font-family: 'DM Sans', sans-serif !important;
     font-size: 1rem !important;
     padding: 0.75rem 1rem !important;
-    transition: border-color 0.2s, box-shadow 0.2s !important;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease !important;
 }
+
+/* Placeholder text */
+.stTextInput > div > div > input::placeholder {
+    color: #666666 !important;
+    opacity: 1 !important;
+    -webkit-text-fill-color: #666666 !important;
+}
+
+/* Focus effect */
 .stTextInput > div > div > input:focus {
     border-color: #ff8c32 !important;
     box-shadow: 0 0 0 3px rgba(255,140,50,0.12) !important;
+    outline: none !important;
 }
+
+/* Label */
 .stTextInput > label {
     font-family: 'DM Mono', monospace !important;
     font-size: 0.72rem !important;
